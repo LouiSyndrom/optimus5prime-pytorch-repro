@@ -141,6 +141,11 @@ Sample, P. J. et al. (2019). [Human 5′ UTR design and variant effect predictio
 
 Original implementation: [https://github.com/pjsample/human_5utr_modeling](https://github.com/pjsample/human_5utr_modeling)
 
+## 8. AI usage
+
+AI tools were used to assist with code refinement, debugging, documentation.
+
+
 ## Authorship
 
 The initial CNN architecture was developed by Brain, and the optimized Multiscale CNN and its data-splitting protocol were developed by Evan Lin.
