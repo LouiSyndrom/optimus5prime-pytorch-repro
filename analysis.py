@@ -2,6 +2,8 @@ from model import CNN
 from data import make_batches
 import torch
 
+# (NO AI USED):
+
 if torch.cuda.is_available():
     device = torch.device("cuda")
 else:
