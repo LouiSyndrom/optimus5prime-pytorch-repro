@@ -14,7 +14,7 @@ loss_func = torch.nn.MSELoss()
 
 
 def analyze(model: CNN, analyzing_tensors: tuple[torch.Tensor, torch.Tensor], epoch: int) -> float:
-
+ 
     analyzing_batches = make_batches(analyzing_tensors)
 
     model.eval()
